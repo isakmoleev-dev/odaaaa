@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="top-bar">
+                <span>Welcome visitor you can <a href="#">login</a> or <a href="#">create an account</a></span>
+                <div class="search-bar">
+                    <input type="text" placeholder="Search...">
+                </div>
+                <div class="cart">
+                    🛒 Shopping Cart: 4 item(s) - $329.00
+                </div>
+            </div>
+
+            <ul class="main-nav">
+                <li><a href="#">Audiobooks</a></li>
+                <li><a href="#">E-Books</a></li>
+                <li>
+                    <a href="#">Books ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#">Customer Favorites</a></li>
+                        <li><a href="#">NY Times Bestsellers</a></li>
+                        <li><a href="#">Best Books of the Month</a></li>
+                        <li><a href="#">New Releases</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">Textbooks</a></li>
+                <li><a href="#">Business</a></li>
+                <li><a href="#">Children</a></li>
+                <li><a href="#">Magazines</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <!-- Первая полка -->
+        <section class="shelf-section">
+            <div class="section-title">Special Offers</div>
+            <div class="shelf">
+                <!-- Книга 1 -->
+                <div class="book">
+                    <!-- Замените src на свою обложку -->
+                    <img src="мы все мертвы.png" alt="Book Cover">
+                </div>
+                <!-- Книга 2 -->
+                <div class="book">
+                    <img src="ясожру.jpg" alt="Book Cover">
+                </div>
+                <!-- Книга 3 (с детальной информацией при наведении) -->
+                <div class="book">
+                    <img src="лысые.png" alt="кто такие лысые?">
+                    <div class="book-info">
+                        <h4>кто такие лысые?</h4>
+                        <p>By Suzanne Collins</p>
+                        <div class="price-old">Old price: $94.99</div>
+                        <div class="price-new">New Price: $67.99</div>
+                        <button class="btn-cart">Add to cart</button>
+                    </div>
+                </div>
+                <!-- Книга 4 -->
+                <div class="book">
+                    <img src="король неверленда.png" alt="Book Cover">
+                </div>
+            </div>
+        </section>
+
+        <!-- Вторая полка -->
+        <section class="shelf-section">
+            <div class="section-title">What's New</div>
+            <div class="shelf">
+                <div class="book"><img src="алиса.png" alt="Cover"></div>
+                <div class="book"><img src="бедная лиза.png" alt="Cover"></div>
+                <div class="book"><img src="агата.png" alt="Cover"></div>
+                <div class="book"><img src="вниз.png" alt="Cover"></div>
+                <div class="book"><img src="гарри.jpg" alt="Cover"></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer>
+        <div class="container footer-columns">
+            <div class="footer-col">
+                <h4>Information</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Delivery Information</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Customer Service</h4>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">Site Map</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Extras</h4>
+                <ul>
+                    <li><a href="#">Brands</a></li>
+                    <li><a href="#">Gift Vouchers</a></li>
+                    <li><a href="#">Affiliates</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>My Account</h4>
+                <ul>
+                    <li><a href="#">My Account</a></li>
+                    <li><a href="#">Order History</a></li>
+                    <li><a href="#">Wish List</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
